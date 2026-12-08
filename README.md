@@ -1,4 +1,4 @@
-# DAD - Doctor On Doorstep
+# DAD - Doctor At Doorstep
 
 Website for a doorstep veterinary service in Hyderabad (Dr. Venu Sailla). Made by Eashwar Abhim, roll no. 26120456, for the Website Development final project (IIMB BBA DBE).
 
