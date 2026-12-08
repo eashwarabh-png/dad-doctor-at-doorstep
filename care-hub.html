@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Care Hub | DAD - Doctor On Doorstep</title>
+  <!-- google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- navigation bar -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-name">DAD <span class="brand-accent">Doctor On Doorstep</span></a>
+      <button type="button" id="menu-toggle" class="menu-btn">Menu</button>
+      <nav id="main-nav" class="navbar">
+        <a href="index.html" class="tr nav-link" data-te="హోమ్" data-hi="होम">Home</a>
+        <a href="about.html" class="tr nav-link" data-te="డాక్టర్ గురించి" data-hi="डॉक्टर के बारे में">About Dr. Venu</a>
+        <a href="services.html" class="tr nav-link" data-te="సేవలు &amp; ఫీజులు" data-hi="सेवाएँ और फीस">Services &amp; Fees</a>
+        <a href="care-hub.html" class="tr nav-link active-page" data-te="కేర్ హబ్" data-hi="केयर हब">Care Hub</a>
+        <a href="drives.html" class="tr nav-link" data-te="వ్యాక్సినేషన్ డ్రైవ్స్" data-hi="वैक्सीनेशन ड्राइव">Vaccination Drives</a>
+        <a href="contact.html" class="tr nav-link" data-te="విజిట్ బుక్ చేయండి" data-hi="विज़िट बुक करें">Book a Visit</a>
+        <div class="lang-switch">
+          <button type="button" class="lang-btn active-lang" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="te">తెలుగు</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिंदी</button>
+        </div>
+        <a href="tel:+917095283877" class="nav-cta">Call 70952 83877</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="hero-badge">Pet Parent Library</span>
+        <h1>Care Hub and Home Meal Guide</h1>
+        <p>Quick helpers, budget-friendly homemade meal ideas and safety tables for all animals.</p>
+      </div>
+    </section>
+
+    <section class="section-white" id="call-now">
+      <div class="container narrow-box">
+        <span class="mini-pill">Quick Helper</span>
+        <h2 class="section-title">Should I Call Now?</h2>
+        <p class="section-intro">Tick everything you can see. You get an answer straight away.</p>
+        <div class="estimator-card" id="helper">
+          <p class="est-label">Serious signs</p>
+          <label class="block-choice"><input type="checkbox" class="flag-red"> Struggling to breathe, collapsed or cannot stand</label>
+          <label class="block-choice"><input type="checkbox" class="flag-red"> Heavy bleeding or a deep wound</label>
+          <label class="block-choice"><input type="checkbox" class="flag-red"> Fits (seizures)</label>
+          <label class="block-choice"><input type="checkbox" class="flag-red"> Has eaten something poisonous or harmful</label>
+          <label class="block-choice"><input type="checkbox" class="flag-red"> Swollen hard belly, or straining and cannot pass urine</label>
+          <p class="est-label">Worrying signs</p>
+          <label class="block-choice"><input type="checkbox" class="flag-yellow"> Vomiting or loose motion more than once</label>
+          <label class="block-choice"><input type="checkbox" class="flag-yellow"> Not eating or drinking since yesterday</label>
+          <label class="block-choice"><input type="checkbox" class="flag-yellow"> Limping, or very weak and dull</label>
+          <label class="block-choice"><input type="checkbox" class="flag-yellow"> Feels hot, or has fever</label>
+          <label class="block-choice"><input type="checkbox" class="flag-yellow"> Scratching a lot, or an ear or skin problem</label>
+          <p id="helper-result" class="result-banner light-result">Tick what you see above.</p>
+          <a href="tel:+917095283877" class="btn btn-gold">Call 70952 83877</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sage">
+      <div class="container narrow-box">
+        <span class="mini-pill">Hyderabad Summer</span>
+        <h2 class="section-title"><a class="src-link" href="https://avma.org/resources/pet-owners/petcare/warm-weather-pet-safety" target="_blank" rel="noopener" title="Idea taken from: AVMA - Warm weather pet safety">Heat Safety Meter</a></h2>
+        <p class="section-intro">Slide to today's temperature to see what is safe for your animal.</p>
+        <div class="estimator-card">
+          <label for="heat-range" class="est-label">Temperature: <span id="heat-value">34</span> degrees C</label>
+          <input type="range" id="heat-range" min="0" max="46" value="34">
+          <p id="heat-result" class="result-banner light-result"></p>
+          <p class="small-note dark">Pavement test: press the back of your hand on the road for 5 seconds. If it is too hot for you, it is too hot for paws.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sage">
+      <div class="container narrow-box">
+        <h2 class="section-title">A Care Tip for Today</h2>
+        <p class="section-intro">Press the button for a quick, practical tip you can use right away.</p>
+        <button type="button" id="tip-btn" class="btn btn-gold">Show Another Tip</button>
+        <p id="daily-tip-text" class="tip-card">Keep fresh, cool water in two separate corners of your home during Hyderabad summers, so older pets do not have to walk far when thirsty.</p>
+      </div>
+    </section>
+
+    <section class="section-cream">
+      <div class="container narrow-box">
+        <h2 class="section-title">Calm Home Visit Checklist</h2>
+        <p class="section-intro">Tick each step before Dr. Venu arrives.</p>
+        <div class="prep-box">
+          <label class="block-choice"><input type="checkbox" class="prep-check"> Keep your animal in one quiet room with the door closed (especially cats).</label>
+          <label class="block-choice"><input type="checkbox" class="prep-check"> Keep past prescriptions or vaccine papers ready on a table.</label>
+          <label class="block-choice"><input type="checkbox" class="prep-check"> Keep a clean towel nearby.</label>
+          <label class="block-choice"><input type="checkbox" class="prep-check"> Note when your animal last ate, drank or passed stool.</label>
+          <label class="block-choice"><input type="checkbox" class="prep-check"> Write down any food, medicine or treat given in the last few days.</label>
+          <label class="block-choice"><input type="checkbox" class="prep-check"> Take a quick photo or short video of anything that worries you (a wound, a limp, a cough).</label>
+          <div class="progress-track"><div id="prep-bar" class="progress-bar"></div></div>
+          <p id="prep-status" class="result-banner light-result">0 of 6 steps ready.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-blue" id="meals">
+      <div class="container">
+        <h2 class="section-title">Budget-Friendly Homemade Meal and Recovery Ideas</h2>
+        <p class="section-intro"><strong>Medical note:</strong> These ideas are for short-term comfort or as an occasional treat. Always ask Dr. Venu before making homemade food your animal's full daily diet. Hover over (or tap) a heading to see the trusted source it comes from.</p>
+        <div class="grid-3">
+          <article class="service-card reveal"><h3><a class="src-link" href="https://aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet" target="_blank" rel="noopener" title="Idea taken from: ASPCA - Foods You Can Safely Share with Your Pet">General Wellness</a></h3><ol class="step-list"><li><strong>Dogs:</strong> boil plain rice, boneless chicken and a little pumpkin until soft.</li><li>Let it cool, then serve a small portion.</li><li><strong>Cats:</strong> plain boiled shredded chicken, or steamed fish with every bone removed.</li><li><strong>No salt, no oil, no spices.</strong></li></ol></article>
+          <article class="service-card reveal"><h3><a class="src-link" href="https://vcahospitals.com/resources/conditions-dog/stomach-digestion/8-home-remedies-for-diarrhea-and-2-that-are-dangerous-for-your-pet" target="_blank" rel="noopener" title="Idea taken from: VCA Animal Hospitals - Home remedies for diarrhea">Stomach Ache and Loose Motion</a></h3><ol class="step-list"><li>Rest the tummy for a few hours, but keep clean water available.</li><li><strong>Dogs:</strong> offer soft overcooked rice with boiled pumpkin in small spoons, and a little plain curd if it suits them.</li><li><strong>Cats:</strong> small portions of plain boiled chicken with water. <strong>Avoid milk.</strong></li><li>Still loose after a day, or blood seen? <strong>Please call us.</strong></li></ol></article>
+          <article class="service-card reveal"><h3><a class="src-link" href="https://www.akc.org/expert-advice/nutrition/six-foods-to-feed-your-dog-when-hes-sick/" target="_blank" rel="noopener" title="Idea taken from: American Kennel Club - Foods to feed your dog when he is sick">Fever and Weakness</a></h3><ol class="step-list"><li>Offer warm, unsalted chicken broth gently. <strong>No onion or garlic.</strong></li><li>Keep clean water close and let the animal rest.</li><li>A fever needs a doctor, so please call us.</li><li><strong>Never give human medicines</strong> such as paracetamol.</li></ol></article>
+          <article class="service-card reveal"><h3><a class="src-link" href="https://vcahospitals.com/know-your-pet/feeding-mature-and-senior-dogs" target="_blank" rel="noopener" title="Idea taken from: VCA Animal Hospitals - Feeding mature and senior dogs">Senior Pets</a></h3><ol class="step-list"><li>Give warm, soft, mashed meals, such as oats cooked in water with boiled egg white or pumpkin.</li><li>Serve smaller portions, a little more often.</li><li>Serve at a comfortable height so old joints do not strain.</li><li>Ask Dr. Venu about a diet plan for health problems.</li></ol></article>
+          <article class="service-card reveal"><h3><a class="src-link" href="https://healthtopics.vetmed.ucdavis.edu/node/1176" target="_blank" rel="noopener" title="Idea taken from: UC Davis School of Veterinary Medicine - Nutrition for Birds">Birds and Small Pets</a></h3><ol class="step-list"><li>Wash fresh greens and vegetables well.</li><li>Offer soaked sprouts and small pieces of fruit with the seeds removed.</li><li>Change water and leftover fresh food every day.</li><li><strong>Never give avocado or salty snacks.</strong></li></ol></article>
+          <article class="service-card reveal"><h3><a class="src-link" href="https://nddb.coop/farmer/animal-nutrition/feeding-of-dairy-animals" target="_blank" rel="noopener" title="Idea taken from: NDDB - Feeding of Dairy Animals">Cows, Goats and Farm Animals</a></h3><ol class="step-list"><li>Keep clean water available at all times.</li><li>Give fresh chopped green fodder along with dry fodder.</li><li><strong>Change feed slowly</strong>, over several days.</li><li>Ask Dr. Venu about mineral mixture and special feed after calving.</li></ol></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-cream" id="parent-tips">
+      <div class="container">
+        <h2 class="section-title">New Pet Parent? Start Here</h2>
+        <p class="section-intro">Simple do's and don'ts, and what actually comforts a dog with a tummy problem. <a class="src-link" href="https://www.aspca.org/pet-care/general-pet-care/tips-new-dog" target="_blank" rel="noopener" title="Idea taken from: ASPCA - Tips for a New Dog">Source: ASPCA</a></p>
+        <div class="grid-2">
+          <article class="service-card reveal"><h3>Do</h3><ol class="step-list"><li>Book a first check-up and vaccines in the first week.</li><li>Keep a fixed time for meals and walks.</li><li>Give a quiet corner with a bed and fresh water.</li><li>Praise good behaviour straight away.</li><li>Keep your vet's number saved on your phone.</li></ol></article>
+          <article class="service-card reveal"><h3>Don't</h3><ol class="step-list"><li><strong>Don't</strong> give human medicines.</li><li><strong>Don't</strong> feed chocolate, grapes, onion or garlic.</li><li><strong>Don't</strong> shout or hit, it only creates fear.</li><li><strong>Don't</strong> leave a pet alone in a parked car.</li><li><strong>Don't</strong> skip vaccines because the pet "looks fine".</li></ol></article>
+        </div>
+        <article class="service-card reveal comfort-card"><h3><a class="src-link" href="https://vcahospitals.com/resources/conditions-dog/stomach-digestion/8-home-remedies-for-diarrhea-and-2-that-are-dangerous-for-your-pet" target="_blank" rel="noopener" title="Idea taken from: VCA Animal Hospitals - Home remedies for diarrhea">Gentle Human Foods That Often Comfort a Dog's Upset Tummy</a></h3><ol class="step-list"><li>Plain boiled rice, soft and a little watery.</li><li>Plain boiled chicken with no bones, salt or spices.</li><li>Plain boiled pumpkin, in small spoons.</li><li>A little plain curd, only if it suits your dog.</li></ol><p><strong>Important:</strong> these comfort the stomach only. They do not treat pain. If your dog is crying, limping, has a swollen belly or will not get up, please call us. <strong>Never give human painkillers.</strong></p></article>
+      </div>
+    </section>
+
+    <section class="section-sage" id="adopt">
+      <div class="container narrow-box">
+        <h2 class="section-title">Thinking of Adopting? Read This First</h2>
+        <p class="section-intro">A pet can make your life better in many ways, and it also changes your days. Pick the kind of home you have. <a class="src-link" href="https://www.avma.org/resources-tools/pet-owners/responsible-pet-ownership" target="_blank" rel="noopener" title="Idea taken from: AVMA - Pet ownership">Source: AVMA</a></p>
+        <div class="adopt-tabs" id="adopt-tabs">
+          <button type="button" class="adopt-btn active-filter" data-adopt="kids">Family with kids</button>
+          <button type="button" class="adopt-btn" data-adopt="nokids">Family without kids</button>
+          <button type="button" class="adopt-btn" data-adopt="single">Living alone</button>
+          <button type="button" class="adopt-btn" data-adopt="couple">Couples</button>
+        </div>
+        <div class="adopt-panel" id="adopt-kids"><ol class="step-list"><li>Teach children to be gentle, and that animals need rest and quiet.</li><li>Never leave a small child alone with any animal.</li><li>Give children small jobs, like filling the water bowl, but adults stay responsible.</li><li>A calm adult pet is often easier with small children than a very young puppy or kitten.</li></ol></div>
+        <div class="adopt-panel hidden" id="adopt-nokids"><ol class="step-list"><li>Agree early on who feeds, who walks and who pays the vet.</li><li>Plan for 10 to 15 years or more, not just the cute first months.</li><li>Keep a steady routine. Animals feel safe when days are predictable.</li><li>Use your free time for early training and meeting new people and places.</li></ol></div>
+        <div class="adopt-panel hidden" id="adopt-single"><ol class="step-list"><li>You are the only caregiver, so line up a friend or neighbour as a backup for emergencies and travel.</li><li>Think about long work hours. An adult cat, or a dog with a walker, may suit better than a young puppy.</li><li>Keep an emergency card with your vet's number in your wallet or on the fridge.</li><li>A pet is good company, but it does not replace your own friends and family.</li></ol></div>
+        <div class="adopt-panel hidden" id="adopt-couple"><ol class="step-list"><li>Talk first: who does what, and what happens if you move cities or your plans change.</li><li>Share the costs and the daily routine fairly.</li><li>Adopt only when your living arrangement feels stable.</li><li>Both of you should meet the vet and know the pet's health records.</li></ol></div>
+        <h3 class="underrated-head">8 Underrated Things Everyone Should Know</h3>
+        <ol class="step-list underrated">
+          <li><strong>The real cost is more than food:</strong> vaccines, check-ups, grooming and emergencies. Keep a small savings pot.</li>
+          <li><strong>Travel gets slower:</strong> plan a trusted sitter or pet-friendly trips early.</li>
+          <li><strong>Check your home rules:</strong> ask the landlord or apartment association before you adopt.</li>
+          <li><strong>Pets feel your routine:</strong> a change in your timings or a long absence can upset them.</li>
+          <li><strong>Boarding is not for everyone:</strong> some animals get stressed and low in a dog hostel. Try a short stay first, or a home sitter.</li>
+          <li><strong>Training is a small daily habit:</strong> ten calm minutes a day beats one big class.</li>
+          <li><strong>Pets grow old:</strong> senior years need more check-ups, so plan for the whole life.</li>
+          <li><strong>Adult and street-rescue animals can be wonderful:</strong> many settle in quickly and skip the puppy stage.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section-blue" id="facts">
+      <div class="container narrow-box">
+        <h2 class="section-title light-text">Did You Know?</h2>
+        <p class="section-intro light-subtext">Fun facts about animals and their long history with people. A new one every 8 seconds.</p>
+        <p id="fact-box" class="fact-card"></p>
+      </div>
+    </section>
+
+
+    <section class="section-cream">
+      <div class="container">
+        <h2 class="section-title"><a class="src-link" href="https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets" target="_blank" rel="noopener" title="Idea taken from: ASPCA - People Foods to Avoid Feeding Your Pets">Foods Never to Feed</a></h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Item</th><th>Risk to</th><th>Why it is dangerous</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Onion, garlic and chives</strong></td><td>Dogs, cats and cattle</td><td>Can damage red blood cells and cause anaemia.</td></tr>
+              <tr><td><strong>Grapes and raisins</strong></td><td>Dogs</td><td>Can cause sudden kidney failure, even in small amounts.</td></tr>
+              <tr><td><strong>Chocolate, tea and coffee</strong></td><td>Dogs, cats and birds</td><td>Can cause vomiting, a racing heart and fits.</td></tr>
+              <tr><td><strong>Sugar-free gum (xylitol)</strong></td><td>Dogs</td><td>Very dangerous, even in small amounts.</td></tr>
+              <tr><td><strong>Cooked bones and spicy leftovers</strong></td><td>Dogs and cats</td><td>Cooked bones splinter and hurt the gut. Masala upsets the stomach.</td></tr>
+              <tr><td><strong>Avocado and salty snacks</strong></td><td>Birds and small pets</td><td>Avocado is toxic to pet birds, and salt strains tiny kidneys.</td></tr>
+              <tr><td><strong>Mouldy fodder and plastic</strong></td><td>Cows, buffaloes and goats</td><td>Can cause bloat, a blocked stomach and poisoning.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-white">
+      <div class="container">
+        <h2 class="section-title">Just for Fun</h2>
+        <p class="section-intro">Two small games for animal lovers.</p>
+        <div class="grid-2">
+          <article class="service-card reveal">
+            <h3>Pet Age in Human Years</h3>
+            <label for="pet-age" class="est-label">Age of your pet in years</label>
+            <input type="number" id="pet-age" value="3" min="1" max="25">
+            <label class="inline-choice"><input type="radio" name="age-pet" value="dog" checked> Dog</label>
+            <label class="inline-choice"><input type="radio" name="age-pet" value="cat"> Cat</label>
+            <button type="button" id="age-btn" class="btn btn-gold">Find Out</button>
+            <p id="age-result" class="result-banner light-result"></p>
+          </article>
+          <article class="service-card reveal">
+            <h3>Name Picker</h3>
+            <p>Got a new pet and no name yet? Press the button.</p>
+            <button type="button" id="name-btn" class="btn btn-gold">Pick a Name</button>
+            <p id="name-result" class="name-big"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sage">
+      <div class="container narrow-box">
+        <h2 class="section-title">Questions People Ask</h2>
+        <div class="faq-list">
+          <article class="faq-item"><button type="button" class="faq-question">How quickly can Dr. Venu arrive?</button><p class="faq-answer">We are open 24 hours, every day. In the daytime we confirm your slot quickly. Between 10 PM and 6 AM the doctor may take a little longer to reach you.</p></article>
+          <article class="faq-item"><button type="button" class="faq-question">What if I have more than one animal at home?</button><p class="faq-answer">The extra animals are seen in the same visit. Each extra animal gets 20% off.</p></article>
+          <article class="faq-item"><button type="button" class="faq-question">Does Dr. Venu treat farm animals and birds?</button><p class="faq-answer">Yes. Along with dogs and cats, Dr. Venu treats birds, exotic animals and farm animals such as cows. For farms, the fee starts from Rs. 799 and the distance charge is told before the visit.</p></article>
+          <article class="faq-item"><button type="button" class="faq-question">What if my animal needs an X-ray or surgery?</button><p class="faq-answer">The doctor will tell you honestly and guide you on what to do next. We also plan to start an ambulance service in the future.</p></article>
+          <article class="faq-item"><button type="button" class="faq-question">Who pays for medicines, vaccines and lab tests?</button><p class="faq-answer">These are charged at their actual cost, and we tell you before using them.</p></article>
+          <article class="faq-item"><button type="button" class="faq-question">How do I prepare my home?</button><p class="faq-answer">Keep one quiet room free, keep old prescriptions or vaccine papers in one place, and keep other pets in a separate room.</p></article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>DAD - Doctor On Doorstep</h3>
+        <p>Doorstep veterinary care across Hyderabad, Telangana.</p>
+        <p>Led by Dr. Venu Sailla (BVSc &amp; AH, PVNRTVU Rajendranagar).</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Dr. Venu</a></li>
+          <li><a href="services.html">Services &amp; Fees</a></li>
+          <li><a href="care-hub.html">Care Hub</a></li>
+          <li><a href="contact.html">Book a Visit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact and Hours</h4>
+        <p>Phone and WhatsApp: <a href="tel:+917095283877">70952 83877</a></p>
+        <p>WhatsApp and enquiries: <a href="https://wa.me/918008215050">80082 15050</a></p>
+        <p>Open 24 hours, every day. Between 10 PM and 6 AM the doctor may take a little longer to arrive.</p>
+      </div>
+    </div>
+    <div class="container footer-end">
+      <p>Copyright 2026 DAD - Doctor On Doorstep | Hyderabad, Telangana</p>
+      <p>Website built by Eashwar Abhim as a course project.</p>
+    </div>
+  </footer>
+
+  <!-- sticky bar for phones -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+917095283877" class="sticky-call">Call Now</a>
+    <a href="https://wa.me/918008215050" class="sticky-whatsapp">WhatsApp</a>
+  </div>
+
+    <div class="scroll-buttons">
+    <button type="button" id="scroll-up" aria-label="Scroll to top">&#9650;</button>
+    <button type="button" id="scroll-down" aria-label="Scroll to bottom">&#9660;</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

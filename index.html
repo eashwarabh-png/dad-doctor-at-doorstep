@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAD - Doctor On Doorstep | Vet at Home in Hyderabad</title>
+  <!-- google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="promo-bar" class="promo-strip">
+    <p class="tr" data-te="మొదటి హోమ్ విజిట్ కేవలం ₹399 | 24 గంటలూ అందుబాటులో | 70952 83877 కు కాల్ చేయండి" data-hi="पहली होम विज़िट सिर्फ़ ₹399 | 24 घंटे उपलब्ध | 70952 83877 पर कॉल करें">First home visit only <strong>Rs. 399</strong> | Open 24 hours | Call <strong>70952 83877</strong></p>
+    <button type="button" id="close-promo" class="promo-close" aria-label="Close this message">X</button>
+  </div>
+
+  <!-- navigation bar -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-name">DAD <span class="brand-accent">Doctor On Doorstep</span></a>
+      <button type="button" id="menu-toggle" class="menu-btn">Menu</button>
+      <nav id="main-nav" class="navbar">
+        <a href="index.html" class="tr nav-link active-page" data-te="హోమ్" data-hi="होम">Home</a>
+        <a href="about.html" class="tr nav-link" data-te="డాక్టర్ గురించి" data-hi="डॉक्टर के बारे में">About Dr. Venu</a>
+        <a href="services.html" class="tr nav-link" data-te="సేవలు &amp; ఫీజులు" data-hi="सेवाएँ और फीस">Services &amp; Fees</a>
+        <a href="care-hub.html" class="tr nav-link" data-te="కేర్ హబ్" data-hi="केयर हब">Care Hub</a>
+        <a href="drives.html" class="tr nav-link" data-te="వ్యాక్సినేషన్ డ్రైవ్స్" data-hi="वैक्सीनेशन ड्राइव">Vaccination Drives</a>
+        <a href="contact.html" class="tr nav-link" data-te="విజిట్ బుక్ చేయండి" data-hi="विज़िट बुक करें">Book a Visit</a>
+        <div class="lang-switch">
+          <button type="button" class="lang-btn active-lang" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="te">తెలుగు</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिंदी</button>
+        </div>
+        <a href="tel:+917095283877" class="nav-cta">Call 70952 83877</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- hero -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="tr hero-badge" data-te="24 గంటలూ అందుబాటులో | హైదరాబాద్" data-hi="24 घंटे उपलब्ध | हैदराबाद">Open 24 hours | Hyderabad</span>
+          <h1 class="tr" data-te="మీ ఇంటి దగ్గరకే వెట్ డాక్టర్" data-hi="आपके घर के दरवाज़े पर वेट डॉक्टर">Your vet, at your doorstep</h1>
+          <p class="typed-line">Home visits for: <span id="typed-animal" class="typed-highlight"></span><span id="type-cursor" class="type-cursor">|</span></p>
+          <p class="tr hero-subtext" data-te="మీ పెట్స్ కి, పశువులకి ఇంటి దగ్గరే ట్రీట్‌మెంట్. క్లినిక్ కి వెళ్లే శ్రమ లేదు." data-hi="आपके पेट्स और फार्म के जानवरों का ट्रीटमेंट घर पर ही। क्लिनिक जाने की भागदौड़ नहीं।">DAD - Doctor On Doorstep brings Dr. Venu Sailla to your home, so your animal stays calm and you skip the clinic queue. Pets, farm animals and exotic animals are all treated at home.</p>
+          <p id="live-status" class="live-chip"></p>
+          <div class="hero-actions">
+            <a class="tr btn btn-gold" data-te="హోమ్ విజిట్ బుక్ చేయండి" data-hi="होम विज़िट बुक करें" href="contact.html">Book Home Visit</a>
+            <a class="btn btn-outline-light" href="https://wa.me/917095283877">WhatsApp 70952 83877</a>
+            <a class="btn btn-outline-light" href="https://wa.me/918008215050">WhatsApp 80082 15050</a>
+          </div>
+        </div>
+        <div class="doorways">
+          <p class="door-hint">Knock knock. Tap a doorway.</p>
+          <div class="door-row" id="door-row">
+            <button class="door" data-door="dogs" type="button"><img src="dog-sleepy.jpg" alt="A sleepy dog"><span>Dogs</span></button>
+            <button class="door" data-door="cats" type="button"><img src="home-visit.jpg" alt="A cat being examined at home"><span>Cats</span></button>
+            <button class="door" data-door="farm" type="button"><img src="calf-kitten.jpg" alt="A calf and a kitten on straw"><span>Farm</span></button>
+            <button class="door" data-door="exotic" type="button"><img src="lamb-chicks.jpg" alt="A lamb with chicks"><span>Birds and more</span></button>
+          </div>
+          <p id="door-answer" class="door-answer">Pick who is at home, and we will tell you what Dr. Venu does for them.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- scrolling banner -->
+    <div class="marquee-band">
+      <div class="marquee-track">
+        <span>OPEN 24 HOURS</span><span>*</span><span>DOGS AND CATS</span><span>*</span><span>COWS AND FARM ANIMALS</span><span>*</span><span>BIRDS AND EXOTIC PETS</span><span>*</span><span>FIRST VISIT RS. 399</span><span>*</span><span>BLOOD SAMPLE COLLECTION AT HOME</span><span>*</span>
+        <span>OPEN 24 HOURS</span><span>*</span><span>DOGS AND CATS</span><span>*</span><span>COWS AND FARM ANIMALS</span><span>*</span><span>BIRDS AND EXOTIC PETS</span><span>*</span><span>FIRST VISIT RS. 399</span><span>*</span><span>BLOOD SAMPLE COLLECTION AT HOME</span><span>*</span>
+      </div>
+    </div>
+
+    <!-- animals -->
+    <section class="section-cream reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="tr" data-te="ప్రతి జంతువుకు ఇంటి వద్దే ప్రేమతో వైద్యం" data-hi="हर जानवर का घर पर ही प्यार से इलाज">Every Animal Treated Gently at Home</h2>
+          <p class="section-intro">From shy cats and senior dogs to birds and cows. Dr. Venu comes to them.</p>
+        </div>
+        <div class="grid-4">
+          <article class="animal-card">
+            <div class="card-photo"><img src="puppy.jpg" alt="A happy golden puppy"></div>
+            <div class="card-body"><span class="mini-pill">Dogs</span><h3>Dogs of every size</h3><p>Check-ups, vaccines, wounds and blood samples, in your dog's favourite corner.</p></div>
+          </article>
+          <article class="animal-card">
+            <div class="card-photo"><img src="kittens.jpg" alt="Three kittens sleeping side by side"></div>
+            <div class="card-body"><span class="mini-pill">Cats</span><h3>No carrier, no panic</h3><p>A quiet-room check-up, without a stressful car ride.</p></div>
+          </article>
+          <article class="animal-card">
+            <div class="card-photo"><img src="calf-kitten.jpg" alt="A kitten resting beside a calf"></div>
+            <div class="card-body"><span class="mini-pill">Farm animals</span><h3>Cows and more</h3><p>Dr. Venu has worked with cows and other large animals, including emergency surgeries.</p></div>
+          </article>
+          <article class="animal-card">
+            <div class="card-photo"><img src="lamb-chicks.jpg" alt="A lamb with a rabbit and chicks"></div>
+            <div class="card-body"><span class="mini-pill">Birds and exotics</span><h3>Small and unusual pets</h3><p>Birds and exotic animals are welcome too. Call us and tell us about your animal.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- photo strip -->
+    <div class="photo-strip">
+      <div class="photo-track">
+        <img src="dog-sleepy.jpg" alt="A dog sleeping on a sofa"><img src="puppy-lamb.jpg" alt="A puppy and a lamb on a small chair"><img src="dog-horse.jpg" alt="A dog beside a horse"><img src="dog-fence.jpg" alt="A white dog at a wooden fence with sheep"><img src="lamb-chicks.jpg" alt="A lamb with a rabbit and chicks"><img src="boy-lamb.jpg" alt="A boy hugging a lamb">
+        <img src="dog-sleepy.jpg" alt=""><img src="puppy-lamb.jpg" alt=""><img src="dog-horse.jpg" alt=""><img src="dog-fence.jpg" alt=""><img src="lamb-chicks.jpg" alt=""><img src="boy-lamb.jpg" alt="">
+      </div>
+    </div>
+
+    <!-- why dad -->
+    <section class="section-white reveal">
+      <div class="container">
+        <h2 class="tr section-title" data-te="పెట్ పేరెంట్స్ DAD ని ఎందుకు ఎంచుకుంటారు" data-hi="पेट पेरेंट्स DAD को क्यों चुनते हैं">Why Pet Parents Choose DAD</h2>
+        <div class="grid-3">
+          <article class="feature-card"><span class="icon-badge">01</span><h3>The doctor comes to you</h3><p>No waiting room, no travel. Your animal is examined in a place it already knows.</p></article>
+          <article class="feature-card"><span class="icon-badge">02</span><h3>Fair starter prices</h3><p>First visit Rs. 399, regular visit Rs. 599. You hear the fee before you book.</p></article>
+          <article class="feature-card"><span class="icon-badge">03</span><h3>Trained beyond dogs and cats</h3><p>Hands-on training at Madras Veterinary College and emergency surgeries on cows and other animals at a government hospital in Nizamabad.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- call now teaser -->
+    <section class="section-sage reveal">
+      <div class="container teaser-box">
+        <div>
+          <h2>Not sure if you should call?</h2>
+          <p>Tick what you can see in your animal and get a quick answer: call now, book today, or watch at home.</p>
+        </div>
+        <a href="care-hub.html#call-now" class="btn btn-gold">Try the Quick Helper</a>
+      </div>
+    </section>
+
+    <!-- area checker -->
+    <section class="section-cream reveal" id="area-checker-section">
+      <div class="container narrow-box">
+        <h2 class="tr" data-te="మీ ఏరియా కి మేము వస్తామా?" data-hi="क्या हम आपके एरिया में आते हैं?">Do We Come to Your Area?</h2>
+        <p class="section-intro">Type your area in Hyderabad, for example Kondapur or Banjara Hills.</p>
+        <div class="checker-row">
+          <label for="area-input" class="sr-only">Your area</label>
+          <input type="text" id="area-input" placeholder="Type your area here" maxlength="40">
+          <button type="button" id="check-area-btn" class="btn btn-gold">Check Area</button>
+        </div>
+        <div class="mini-lang" id="area-lang"><button type="button" data-l="en" class="active-lang">English</button><button type="button" data-l="te">తెలుగు</button><button type="button" data-l="hi">हिंदी</button></div>
+          <p id="area-result" class="result-banner"></p>
+      </div>
+    </section>
+
+    <!-- comparison -->
+    <section class="section-white reveal">
+      <div class="container">
+        <h2 class="section-title">Why Dr. Venu Stands Apart</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>What matters</th><th>DAD - Doctor On Doorstep</th><th>Often elsewhere</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Animals treated</strong></td><td>Dogs, cats, birds, exotic animals and farm animals</td><td>Usually only dogs and cats</td></tr>
+              <tr><td><strong>Training</strong></td><td>BVSc &amp; AH, plus one month of hands-on surgical and clinical training at Madras Veterinary College</td><td>Not always shown</td></tr>
+              <tr><td><strong>Emergency experience</strong></td><td>Emergency surgeries on cows and other animals at a government hospital in Nizamabad</td><td>Not always shown</td></tr>
+              <tr><td><strong>Fees</strong></td><td>Rs. 399 first visit, Rs. 599 regular</td><td>About Rs. 399 to Rs. 799 for a consultation on some platforms</td></tr>
+              <tr><td><strong>Your doctor</strong></td><td>Dr. Venu attends most home visits himself</td><td>Not always the same doctor</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small-note dark">A general comparison. It is not about any one company.</p>
+      </div>
+    </section>
+
+    <!-- ambulance -->
+    <section class="section-plum reveal">
+      <div class="container ambulance-box">
+        <div>
+          <span class="hero-badge">Coming Soon</span>
+          <h2 class="light-text">DAD Pet and Animal Ambulance</h2>
+          <p class="light-subtext">Dr. Venu plans to start an ambulance service in the future, so that an animal who needs a hospital can be taken there safely.</p>
+        </div>
+        <a href="about.html#ambulance" class="btn btn-gold">Read More</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>DAD - Doctor On Doorstep</h3>
+        <p>Doorstep veterinary care across Hyderabad, Telangana.</p>
+        <p>Led by Dr. Venu Sailla (BVSc &amp; AH, PVNRTVU Rajendranagar).</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Dr. Venu</a></li>
+          <li><a href="services.html">Services &amp; Fees</a></li>
+          <li><a href="care-hub.html">Care Hub</a></li>
+          <li><a href="contact.html">Book a Visit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact and Hours</h4>
+        <p>Phone and WhatsApp: <a href="tel:+917095283877">70952 83877</a></p>
+        <p>WhatsApp and enquiries: <a href="https://wa.me/918008215050">80082 15050</a></p>
+        <p>Open 24 hours, every day. Between 10 PM and 6 AM the doctor may take a little longer to arrive.</p>
+      </div>
+    </div>
+    <div class="container footer-end">
+      <p>Copyright 2026 DAD - Doctor On Doorstep | Hyderabad, Telangana</p>
+      <p>Website built by Eashwar Abhim as a course project.</p>
+    </div>
+  </footer>
+
+  <!-- sticky bar for phones -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+917095283877" class="sticky-call">Call Now</a>
+    <a href="https://wa.me/918008215050" class="sticky-whatsapp">WhatsApp</a>
+  </div>
+
+    <div class="scroll-buttons">
+    <button type="button" id="scroll-up" aria-label="Scroll to top">&#9650;</button>
+    <button type="button" id="scroll-down" aria-label="Scroll to bottom">&#9660;</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

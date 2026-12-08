@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services and Fees | DAD - Doctor On Doorstep</title>
+  <!-- google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- navigation bar -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-name">DAD <span class="brand-accent">Doctor On Doorstep</span></a>
+      <button type="button" id="menu-toggle" class="menu-btn">Menu</button>
+      <nav id="main-nav" class="navbar">
+        <a href="index.html" class="tr nav-link" data-te="హోమ్" data-hi="होम">Home</a>
+        <a href="about.html" class="tr nav-link" data-te="డాక్టర్ గురించి" data-hi="डॉक्टर के बारे में">About Dr. Venu</a>
+        <a href="services.html" class="tr nav-link active-page" data-te="సేవలు &amp; ఫీజులు" data-hi="सेवाएँ और फीस">Services &amp; Fees</a>
+        <a href="care-hub.html" class="tr nav-link" data-te="కేర్ హబ్" data-hi="केयर हब">Care Hub</a>
+        <a href="drives.html" class="tr nav-link" data-te="వ్యాక్సినేషన్ డ్రైవ్స్" data-hi="वैक्सीनेशन ड्राइव">Vaccination Drives</a>
+        <a href="contact.html" class="tr nav-link" data-te="విజిట్ బుక్ చేయండి" data-hi="विज़िट बुक करें">Book a Visit</a>
+        <div class="lang-switch">
+          <button type="button" class="lang-btn active-lang" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="te">తెలుగు</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिंदी</button>
+        </div>
+        <a href="tel:+917095283877" class="nav-cta">Call 70952 83877</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="hero-badge">Clear Hyderabad Pricing</span>
+        <h1>Services and Fees</h1>
+        <p>Fair starter rates. More than one animal at home? Each extra animal gets 20% off.</p>
+      </div>
+    </section>
+
+    <section class="section-white">
+      <div class="container profile-grid">
+        <div class="reveal"><img src="cat-smile.jpg" alt="A happy orange and white cat with its eyes closed" class="side-photo"></div>
+        <div class="reveal">
+          <span class="mini-pill">More Than One Animal</span>
+          <h2>20% Off for Each Extra Animal</h2>
+          <p>Have more than one dog, cat or farm animal? Dr. Venu sees the others in the same visit, and each extra animal gets 20% off.</p>
+          <a href="#estimator-section" class="btn btn-gold">Try the Cost Estimator</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-cream">
+      <div class="container">
+        <h2 class="section-title">Pick Your Animal</h2>
+        <div class="filter-bar" id="species-filter-bar">
+          <button type="button" class="filter-btn active-filter" data-species="all">All Animals</button>
+          <button type="button" class="filter-btn" data-species="dogs">Dogs</button>
+          <button type="button" class="filter-btn" data-species="cats">Cats</button>
+          <button type="button" class="filter-btn" data-species="small">Birds and Exotics</button>
+          <button type="button" class="filter-btn" data-species="farm">Farm Animals</button>
+        </div>
+
+        <div class="grid-3" id="services-grid">
+          <article class="service-card" data-species="all dogs cats small">
+            <h3>General Check-up</h3>
+            <p class="price-tag">Rs. 599 <span class="offer-pill">Rs. 399 first visit</span></p>
+            <p>Full physical exam, check of fever and appetite, advice on food and deworming, and a written prescription at home.</p>
+          </article>
+          <article class="service-card" data-species="all dogs cats">
+            <h3>Vaccination at Home</h3>
+            <p class="price-tag">Rs. 199 <span class="offer-pill">+ vaccine at its printed price</span></p>
+            <p>The vaccine is given at home, and your pet is watched for 15 minutes afterwards. Ask us about anti-rabies and combined vaccines.</p>
+          </article>
+          <article class="service-card" data-species="all dogs cats small">
+            <h3>Blood and Lab Sample Collection</h3>
+            <p class="price-tag">Rs. 299 <span class="offer-pill">+ lab test cost</span></p>
+            <p>Calm collection of blood, urine or skin samples at home for tests such as CBC and tick fever.</p>
+          </article>
+          <article class="service-card" data-species="all dogs cats small">
+            <h3>Deworming</h3>
+            <p class="price-tag">Rs. 99 <span class="offer-pill">+ tablet cost</span></p>
+            <p>Deworming dose given at home, with advice on when to repeat it.</p>
+          </article>
+          <article class="service-card" data-species="all dogs cats small">
+            <h3>Wound Dressing and Ear Care</h3>
+            <p class="price-tag">Rs. 249</p>
+            <p>Cleaning and bandaging of wounds, ear care and small procedures at home.</p>
+          </article>
+          <article class="service-card" data-species="all farm">
+            <h3>Farm and Large Animal Visit</h3>
+            <p class="price-tag">From Rs. 699</p>
+            <p>Care for cows, buffaloes, goats and other farm animals at your shed or farm, including urgent cases. If your farm is far from the city, we add a small travel charge and tell you before we come.</p>
+          </article>
+          <article class="service-card" data-species="all dogs cats farm">
+            <h3>Street Animals and Strays</h3>
+            <p class="price-tag">Rs. 539</p>
+            <p>On-the-spot treatment for street dogs, cows or other animals hurt on the road, and lost or found pets. One simple price, 10% lower than a general visit.</p>
+          </article>
+        </div>
+        <p class="small-note dark">Medicines, vaccines and lab tests are charged at their actual cost, and we tell you before using them.</p>
+      </div>
+    </section>
+
+    <section class="section-white" id="estimator-section">
+      <div class="container narrow-box">
+        <h2 class="section-title">Work Out Your Visit Cost</h2>
+        <p class="section-intro">Choose your options and see an estimate in rupees before you call.</p>
+        <div class="estimator-card" id="estimator">
+          <p class="est-note"><span class="mini-pill">Estimate only</span> This is a friendly estimate to help you plan. You pay at the time of treatment, and the doctor tells you the final amount before he starts.</p>
+          <div class="est-group">
+            <p class="est-label">Step 1. What kind of visit do you need?</p>
+            <label class="inline-choice"><input type="radio" name="visit-type" value="399" checked> Pet, first visit (Rs. 399)</label>
+            <label class="inline-choice"><input type="radio" name="visit-type" value="599"> Pet, regular visit (Rs. 599)</label>
+            <label class="inline-choice"><input type="radio" name="visit-type" value="539"> Street animal (Rs. 539)</label>
+            <label class="inline-choice"><input type="radio" name="visit-type" value="699"> Farm animal (from Rs. 699)</label>
+            <p class="small-note dark">Farm visit? A small travel charge is added for distance. Please message us on both numbers, 70952 83877 and 80082 15050, and we will tell you the exact charge.</p>
+          </div>
+          <div class="est-group">
+            <label for="pet-count" class="est-label">Step 2. How many animals will the doctor see in the same visit?</label>
+            <input type="number" id="pet-count" value="1" min="1" max="10">
+            <p class="small-note dark">The first animal pays the full visit fee. Every extra animal at the same place gets 20% off.</p>
+          </div>
+          <div class="est-group">
+            <p class="est-label">Step 3. Do you want anything extra done? (optional)</p>
+            <p class="small-note dark">Tick only what you need. If you tick nothing, you pay just the visit fee. Each tick is charged for every animal.</p>
+            <label class="block-choice"><input type="checkbox" class="est-addon" value="199"> Giving a vaccine (+ Rs. 199, the vaccine itself is extra)</label>
+            <label class="block-choice"><input type="checkbox" class="est-addon" value="299"> Taking a blood sample for a lab test (+ Rs. 299, the lab test is extra)</label>
+            <label class="block-choice"><input type="checkbox" class="est-addon" value="99"> Deworming (+ Rs. 99, the tablet is extra)</label>
+            <label class="block-choice"><input type="checkbox" class="est-addon" value="249"> Cleaning and dressing a wound (+ Rs. 249)</label>
+          </div>
+          <table class="bill" aria-label="Estimated bill">
+            <caption>Step 4. Your Estimated Bill</caption>
+            <tr><th>Visit fee<small>The doctor's visit for the first animal</small></th><td id="bill-visit">Rs. 0</td></tr>
+            <tr><th>Extra animals<small>Every animal after the first, at 20% off</small></th><td id="bill-extra">Rs. 0</td></tr>
+            <tr><th>Optional extras<small>The extra things you ticked in Step 3</small></th><td id="bill-services">Rs. 0</td></tr>
+            <tr class="bill-total"><th>Estimated total<small id="bill-note">Medicines, vaccines and lab tests are charged separately</small></th><td id="bill-total">Rs. 0</td></tr>
+          </table>
+          <p class="small-note dark">Timing and distance can change the final amount, and we always tell you before the visit.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-white" id="vaccination-drives">
+      <div class="container narrow-box">
+        <span class="mini-pill">Vaccination Drives</span>
+        <h2 class="section-title">Vaccination Drives for Colonies, Apartments and Farms</h2>
+        <p class="section-intro">Many animals in one place? Dr. Venu and his team can come once and vaccinate them together. This suits apartment communities, street-dog feeders, dairy farms and animal shelters. Tell us the place and how many animals there are, and we will plan a day with you and tell you the group rate before we start.</p>
+        <a class="btn btn-gold" href="drives.html">See Vaccination Drives</a>
+      </div>
+    </section>
+
+    <section class="section-cream" id="vaccine-finder">
+      <div class="container narrow-box">
+        <span class="mini-pill">Puppy and Kitten Helper</span>
+        <h2 class="section-title">When Is the Next Vaccine Due?</h2>
+        <p class="section-intro">Tell us your pet's age in years and months (we change it to weeks for you) and roughly when the last vaccine was given. This shows the usual vaccine timing. Dr. Venu will confirm the exact plan for your pet.</p>
+        <div class="estimator-card">
+          <div class="est-group">
+            <label class="inline-choice"><input type="radio" name="vac-pet" value="dog" checked> Puppy / dog</label>
+            <label class="inline-choice"><input type="radio" name="vac-pet" value="cat"> Kitten / cat</label>
+          </div>
+          <div class="est-group">
+            <p class="est-label">How old is your pet?</p>
+            <label class="inline-choice">Years <input type="number" id="vac-years" value="0" min="0" max="30"></label>
+            <label class="inline-choice">Months (optional) <input type="number" id="vac-months" value="2" min="0" max="11"></label>
+            <p class="small-note dark">We change this into weeks for you:</p>
+            <p id="age-convert" class="age-box"></p>
+          </div>
+          <div class="est-group">
+            <label for="vac-last" class="est-label">When was the last vaccine given? (a rough idea is enough)</label>
+            <select id="vac-last">
+              <option value="none">Never, or I am not sure</option>
+              <option value="recent">Less than 6 months ago</option>
+              <option value="mid">6 to 12 months ago</option>
+              <option value="old">More than a year ago</option>
+            </select>
+          </div>
+          <button type="button" id="vac-btn" class="btn btn-gold">Show Vaccine Timing</button>
+          <p id="vac-result" class="result-banner light-result"></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>DAD - Doctor On Doorstep</h3>
+        <p>Doorstep veterinary care across Hyderabad, Telangana.</p>
+        <p>Led by Dr. Venu Sailla (BVSc &amp; AH, PVNRTVU Rajendranagar).</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Dr. Venu</a></li>
+          <li><a href="services.html">Services &amp; Fees</a></li>
+          <li><a href="care-hub.html">Care Hub</a></li>
+          <li><a href="contact.html">Book a Visit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact and Hours</h4>
+        <p>Phone and WhatsApp: <a href="tel:+917095283877">70952 83877</a></p>
+        <p>WhatsApp and enquiries: <a href="https://wa.me/918008215050">80082 15050</a></p>
+        <p>Open 24 hours, every day. Between 10 PM and 6 AM the doctor may take a little longer to arrive.</p>
+      </div>
+    </div>
+    <div class="container footer-end">
+      <p>Copyright 2026 DAD - Doctor On Doorstep | Hyderabad, Telangana</p>
+      <p>Website built by Eashwar Abhim as a course project.</p>
+    </div>
+  </footer>
+
+  <!-- sticky bar for phones -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+917095283877" class="sticky-call">Call Now</a>
+    <a href="https://wa.me/918008215050" class="sticky-whatsapp">WhatsApp</a>
+  </div>
+
+    <div class="scroll-buttons">
+    <button type="button" id="scroll-up" aria-label="Scroll to top">&#9650;</button>
+    <button type="button" id="scroll-down" aria-label="Scroll to bottom">&#9660;</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
