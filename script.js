@@ -64,6 +64,79 @@ if (liveStatus !== null) {
   }
 }
 
+// ---------- language switch: English, Telugu, Hindi ----------
+const langButtons = document.querySelectorAll('.lang-btn');
+const translatable = document.querySelectorAll('.tr');
+
+// asks Google Translate to translate the rest of the page (it loads a little late, so we try a few times)
+function applyGoogle(lang) {
+  if (lang === 'en') {
+    document.cookie = 'googtrans=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT';
+  } else {
+    document.cookie = 'googtrans=/en/' + lang + '; path=/';
+  }
+  let tries = 0;
+  const timer = setInterval(function () {
+    const combo = document.querySelector('.goog-te-combo');
+    tries++;
+    if (combo !== null) {
+      combo.value = lang;
+      combo.dispatchEvent(new Event('change'));
+      clearInterval(timer);
+    } else if (tries > 20) {
+      clearInterval(timer);
+    }
+  }, 500);
+}
+
+function setLanguage(lang) {
+  for (let i = 0; i < translatable.length; i++) {
+    const item = translatable[i];
+    if (item.getAttribute('data-en') === null) {
+      item.setAttribute('data-en', item.innerHTML);
+    }
+    if (lang === 'en') {
+      item.innerHTML = item.getAttribute('data-en');
+    } else {
+      const text = item.getAttribute('data-' + lang);
+      if (text !== null) {
+        item.innerHTML = text;
+      }
+    }
+  }
+
+  for (let j = 0; j < langButtons.length; j++) {
+    if (langButtons[j].getAttribute('data-lang') === lang) {
+      langButtons[j].classList.add('active-lang');
+    } else {
+      langButtons[j].classList.remove('active-lang');
+    }
+  }
+
+  document.documentElement.setAttribute('lang', lang);
+  applyGoogle(lang);
+
+  try {
+    localStorage.setItem('dad-lang', lang);
+  } catch (error) {
+    // storage is not available, so the choice is just not remembered
+  }
+}
+
+for (let i = 0; i < langButtons.length; i++) {
+  langButtons[i].addEventListener('click', function (e) {
+    setLanguage(e.currentTarget.getAttribute('data-lang'));
+  });
+}
+
+try {
+  const savedLang = localStorage.getItem('dad-lang');
+  if (savedLang === 'te' || savedLang === 'hi') {
+    setLanguage(savedLang);
+  }
+} catch (error) {
+  // storage is not available
+}
 
 // ---------- typewriter line in the hero (home page) ----------
 const sentences = ['Dogs and cats', 'Cows and farm animals', 'Birds and exotic pets', 'Senior pets', 'Vaccinations and blood tests'];
